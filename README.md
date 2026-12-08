@@ -169,19 +169,33 @@ The JSONL format can serve as an input for external analysis scripts or a separa
 ```text
 WinSan/
 ├── main.cpp                 # CLI and process lifecycle monitoring
-├── behavior_engine.cpp/.h   # Initial behavior analysis hook
-├── file_monitor.cpp/.h      # Directory change monitoring
-├── hash.cpp/.h              # SHA-256 hashing
-├── logger.cpp/.h            # Structured event logging
-├── network_monitor.cpp/.h   # TCP connection monitoring
-├── process_filter.cpp/.h    # Executable name filtering
-├── registry_monitor.cpp/.h  # Registry monitoring
-├── target_file_etw.cpp/.h   # Targeted ETW file-I/O monitoring
-├── target_process.cpp/.h    # Target PID lookup
-├── utils.cpp/.h             # Shared utilities
-├── events.json              # Existing event data
-├── events.jsonl             # Event log
-└── monitor.exe              # Committed executable
+├── header/
+     ├── behavior_engine.h
+     ├── file_monitor.h
+     ├── hash.h
+     ├── logger.h
+     ├── network_monitor.h
+     ├── process_filter.h
+     ├── registry_monitor.h
+     ├── target_file_etw.h
+     ├── target_process.h
+     ├── utils.h
+├── src/
+    ├── behavior_engine.cpp      # Initial behavior analysis hook
+    ├── file_monitor.cpp         # Directory change monitoring
+    ├── hash.cpp                 # SHA-256 hashing
+    ├── logger.cpp               # Structured event logging
+    ├── network_monitor.cpp      # TCP connection monitoring
+    ├── process_filter.cpp       # Executable name filtering
+    ├── registry_monitor.cpp     # Registry monitoring
+    ├── target_file_etw.cpp      # Targeted ETW file-I/O monitoring
+    ├── target_process.cpp       # Target PID lookup
+    ├── utils.cpp                # Shared utilities
+├── event/
+    ├── events.json              # Existing event data
+    ├── events.jsonl             # Event log
+├── build/
+    └── monitor.exe              # Committed executable
 ```
 
 ## Current limitations
