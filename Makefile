@@ -4,11 +4,15 @@ LDLIBS = -ladvapi32 -liphlpapi -lws2_32
 
 SRC = main.cpp $(wildcard src/*.cpp)
 HEADERS = $(wildcard headers/*.h)
-EXE = build/monitor.exe
+BUILD_DIR := build
+EXE = $(BUILD_DIR)/monitor.exe
 
 .PHONY: all clean run
 
 all: $(EXE)
+
+$(BUILD_DIR):
+	mkdir -p $@
 
 $(EXE): $(SRC) $(HEADERS)
 	$(CXX) $(CXXFLAGS) $(SRC) -o $(EXE) $(LDLIBS)
