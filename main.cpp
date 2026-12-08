@@ -10,15 +10,15 @@
 #include <ctime>
 #include <winspool.h>
 
-#include "heder/file_monitor.h"
-#include "heder/hash.h"
-#include "heder/logger.h"
-#include "heder/utils.h"
-#include "heder/registry_monitor.h"
-#include "heder/network_monitor.h"
-#include "heder/process_filter.h"
-#include "heder/target_process.h"
-#include "heder/target_file_etw.h"
+#include "header/file_monitor.h"
+#include "header/hash.h"
+#include "header/logger.h"
+#include "header/utils.h"
+#include "header/registry_monitor.h"
+#include "header/network_monitor.h"
+#include "header/process_filter.h"
+#include "header/target_process.h"
+#include "header/target_file_etw.h"
 
 
 using namespace std;
