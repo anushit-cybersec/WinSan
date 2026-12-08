@@ -104,7 +104,7 @@ pacman -S --needed mingw-w64-ucrt-x86_64-gcc
 Suggested build command:
 
 ```bash
-g++ -std=c++17 -O2 -pthread *.cpp -o monitor.exe -ladvapi32 -liphlpapi -lws2_32 -luuid
+make
 ```
 
 The command is based on the source modules and Windows API dependencies; it has not been independently build-tested for this revision. Prefer building from reviewed source rather than relying on the executable committed to the repository.
@@ -115,16 +115,16 @@ Run the program from PowerShell, preferably in an elevated terminal when using E
 
 ```powershell
 # Display available options
-.\monitor.exe --help
+.build\monitor.exe --help
 
 # Monitor general system activity
-.\monitor.exe
+.build\monitor.exe
 
 # Monitor a specific process
-.\monitor.exe --process notepad.exe
+.build\monitor.exe --process notepad.exe
 
 # Short form
-.\monitor.exe -p curl.exe
+.build\monitor.exe -p curl.exe
 ```
 
 | Option | Description |
