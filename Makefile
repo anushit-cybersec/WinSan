@@ -14,7 +14,7 @@ all: $(EXE)
 $(BUILD_DIR):
 	mkdir -p $@
 
-$(EXE): $(SRC) $(HEADERS)
+$(EXE): $(SRC) $(HEADERS) | $(BUILD_DIR) 
 	$(CXX) $(CXXFLAGS) $(SRC) -o $(EXE) $(LDLIBS)
 
 run: all
